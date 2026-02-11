@@ -1,0 +1,13 @@
+pluginManagement { includeBuild("../node_modules/@react-native/gradle-plugin") }
+plugins { id("com.facebook.react.settings") }
+extensions.configure(com.facebook.react.ReactSettingsExtension){ ex -> ex.autolinkLibrariesFromCommand() }
+rootProject.name = 'testDB'
+include ':app'
+includeBuild('../node_modules/@react-native/gradle-plugin')
+
+// Force AGP 8.12.0 for every project (overrides react-native-screens' 4.2.2)
+gradle.beforeProject { project ->
+    project.buildscript {
+        configurations.classpath.resolutionStrategy.force("com.android.tools.build:gradle:8.12.0")
+    }
+}

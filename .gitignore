@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Backend
+apps/backend/target/
+
+# iOS
+**/Pods/
+*.xcuserstate
+xcuserdata/
+
+# Android
+**/android/app/build/
+**/.gradle/
+**/local.properties
+.cxx/
+
+# IDE / OS
+.idea/
+.DS_Store
+*.iml
+
+# Env / secrets
+.env
+.env.local
+*.pem

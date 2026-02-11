@@ -1,0 +1,8 @@
+{
+  "name": "testdb-monorepo",
+  "private": true,
+  "workspaces": [],
+  "scripts": {
+    "backend": "cd apps/backend && ./mvnw spring-boot:run"
+  }
+}

@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: testdb-backend
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/testdb
+
+server:
+  port: 8080
+
+# JWT (cambiar en producción)
+jwt:
+  secret: testdb-secret-key-change-in-production-min-256-bits
+  expiration-ms: 86400000

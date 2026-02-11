@@ -1,0 +1,16 @@
+# MongoDB para el backend testDB.
+# Levantar: docker compose up -d
+# Parar:    docker compose down
+
+services:
+  mongodb:
+    image: mongo:7
+    container_name: testdb-mongodb
+    ports:
+      - "27017:27017"
+    volumes:
+      - testdb-mongo-data:/data/db
+    restart: unless-stopped
+
+volumes:
+  testdb-mongo-data:
